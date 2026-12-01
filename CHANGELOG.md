@@ -2,6 +2,34 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.2.2](https://github.com/bakdata/gradle-plugins/tree/2.2.2) - 2026-12-01
+### What's changed
+
+* Upgrade Dokka to v2 by @philipp94831 in [#83](https://github.com/bakdata/gradle-plugins/pull/83)
+
+* Do not pin Kotlin DSL version by @philipp94831 in [#123](https://github.com/bakdata/gradle-plugins/pull/123)
+
+* Bump org.junit.jupiter:junit-jupiter from 6.1.2 to 6.1.3 in the test-dependencies group across 1 directory by @dependabot[bot] in [#119](https://github.com/bakdata/gradle-plugins/pull/119)
+
+* Bump com.gradle.plugin-publish from 2.1.1 to 2.2.1 by @dependabot[bot] in [#124](https://github.com/bakdata/gradle-plugins/pull/124)
+
+* Bump org.sonarsource.scanner.gradle:sonarqube-gradle-plugin from 7.3.1.8318 to 7.5.0.8588 by @dependabot[bot] in [#125](https://github.com/bakdata/gradle-plugins/pull/125)
+
+* Bump the "build" group with 1 update across multiple ecosystems by @dependabot[bot] in [#122](https://github.com/bakdata/gradle-plugins/pull/122)
+
+* Bump net.researchgate:gradle-release from 3.1.0 to 3.2.0 by @dependabot[bot] in [#126](https://github.com/bakdata/gradle-plugins/pull/126)
+
+* Bump the "build" group with 2 updates across multiple ecosystems by @dependabot[bot] in [#127](https://github.com/bakdata/gradle-plugins/pull/127)
+
+* Bump org.jetbrains.dokka-javadoc from 2.2.0 to 2.3.0 by @dependabot[bot] in [#128](https://github.com/bakdata/gradle-plugins/pull/128)
+
+* Bump org.sonarsource.scanner.gradle:sonarqube-gradle-plugin from 7.5.0.8588 to 7.6.0.18749 by @dependabot[bot] in [#129](https://github.com/bakdata/gradle-plugins/pull/129)
+
+* Bump the "build" group with 2 updates across multiple ecosystems by @dependabot[bot] in [#130](https://github.com/bakdata/gradle-plugins/pull/130)
+
+
+**Full Changelog**: https://github.com/bakdata/gradle-plugins/compare/2.2.1...2.2.2
+
 ## [2.2.1](https://github.com/bakdata/gradle-plugins/tree/2.2.1) - 2026-08-13
 ### What's changed
 
